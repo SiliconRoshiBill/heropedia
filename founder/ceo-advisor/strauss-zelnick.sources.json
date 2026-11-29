@@ -1,0 +1,57 @@
+{
+  "hero": "Strauss Zelnick",
+  "role": "CEO Advisor",
+  "checked": "2026-11-29",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Take-Two CEO Reveals Secrets to Getting Rich",
+      "by": "Grant Taylor-Hill",
+      "venue": "Insider Gaming",
+      "year": 2026,
+      "url": "https://insider-gaming.com/take-two-ceo-reveals-secrets-getting-rich/",
+      "quote_checked": "Never compromise your integrity, it's the only thing you have. | There was a time I acted in a way that wasn't consistent with my views about integrity in business, and it hurt me really badly, and I learned a powerful lesson. | Never do that."
+    },
+    {
+      "id": "S2",
+      "type": "interview",
+      "title": "Creating Value In Media And Communications: Strauss Zelnick, ZMC",
+      "by": "LEADERS Magazine",
+      "venue": "LEADERS Magazine",
+      "year": 2025,
+      "url": "https://www.leadersmag.com/issues/2025.4_Oct/NYC/LEADERS_Zelnick_ZMC.html",
+      "quote_checked": "There's no one approach to leadership, but my approach is very inclusive and kind. | I like to say that I'm creatively risk-forward, and financially risk-averse. | Being an empathetic listener is first how you learn, but secondly, how you lead. | when things go awry, I take responsibility - I don't blame others."
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "Episode #704: Strauss Zelnick — The Leader Who Greenlit Dirty Dancing, Owns Grand Theft Auto, Loves Being Coached, and Might Be the Fittest CEO Alive",
+      "by": "Ryan Hawk",
+      "venue": "The Learning Leader Show",
+      "year": 2026,
+      "url": "https://learningleader.com/strausszelnick/",
+      "quote_checked": "If you can't afford to lose, you don't play the game. | Arrogance is the enemy of continued success."
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "GTA 6 Aiming For 'Perfection' As CEO References Past Metacritic Scores Over 95",
+      "by": "Zack Zwiezen",
+      "venue": "Kotaku",
+      "year": 2025,
+      "url": "https://kotaku.com/gta-6-aiming-for-perfection-as-ceo-references-past-metacritic-scores-over-95-2000641842",
+      "quote_checked": "I think the culture of Rockstar is extraordinary, and we're all pushing hard to to seek perfection."
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "This Non-Gamer Runs One of the World's Biggest Video Game Companies",
+      "by": "Chris Morris",
+      "venue": "Fortune",
+      "year": 2015,
+      "url": "https://fortune.com/2015/07/01/strauss-zelnick-take-two/",
+      "quote_checked": "I'm not a creative type; I'm primarily a business type. | It's my job to attract, retain and provide the resources to the best creative talent in the business. | Consumers need to get some distance, even from the things they love."
+    }
+  ]
+}
