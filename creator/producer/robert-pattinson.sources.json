@@ -1,0 +1,67 @@
+{
+  "hero": "Robert Pattinson",
+  "role": "Producer",
+  "checked": "2026-11-29",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Robert Pattinson Announced As New James Bond",
+      "by": "Hello!",
+      "venue": "Hello! magazine",
+      "year": 2026,
+      "url": "https://www.hellomagazine.com/film/515735/robert-pattinson-announced-as-new-james-bond/",
+      "quote_checked": "James Bond is one of the most legendary characters in cinema, and to be entrusted with 007 is the honour of a lifetime. | To say this role is a dream come true is an understatement. | I am overjoyed to welcome Robert Pattinson as our new James Bond. He has the timeless soul of 007 and brings a spirit that is completely new."
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Robert Pattinson and I Have The Same Hobby: 'Fretting'",
+      "by": "Caitlin Cruz",
+      "venue": "Jezebel",
+      "year": 2022,
+      "url": "https://jezebel.com/robert-pattinson-and-i-have-the-same-hobby-fretting-1848500812",
+      "quote_checked": "I'm constantly doing risk assessments, which drives everybody crazy, trying to predict every single element that could possibly happen. | I just can't help it. I'll do it for every single element, every decision, in my life. | What is the worst-case scenario for this decision?"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Robert Pattinson Claims His \"Deep, Deep Fear of Humiliation\" Helps Him Pick Movie Roles",
+      "by": "Joe Taysom",
+      "venue": "Far Out Magazine",
+      "year": 2023,
+      "url": "https://faroutmagazine.co.uk/robert-pattinson-claims-his-deep-deep-fear-of-humiliation-helps-him-pick-movie-roles/",
+      "quote_checked": "I have a deep, deep fear of humiliation. | And also, you sort of know it's down to you. | You're the one who everyone's going to say is lame."
+    },
+    {
+      "id": "S4",
+      "type": "interview",
+      "title": "Robert Pattinson: \"There's Something very sensual about the way Claire shoots\"",
+      "by": "Hannah Strong",
+      "venue": "Little White Lies",
+      "year": 2019,
+      "url": "https://lwlies.com/interviews/robert-pattinson-high-life-claire-denis/",
+      "quote_checked": "I feel like as soon as I repeat myself even a little bit, I suddenly get really self-conscious. | Also I just get bored, too. | I just trusted Claire so much. | There's something in the way she shoots that's very sensual. | I think having a complete idea of who the character is or what the story's about, it makes it less interesting. | if you're tall and have floppy hair and a posh accent, they're like 'Period dramas!' | No! I don't want to do period dramas! They're boring!"
+    },
+    {
+      "id": "S5",
+      "type": "interview",
+      "title": "\"I know how to hype myself up now\": Robert Pattinson on making The Lighthouse",
+      "by": "Philip Concannon",
+      "venue": "Sight and Sound (BFI)",
+      "year": 2020,
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/i-know-how-hype-myself-now-robert-pattinson-making-lighthouse",
+      "quote_checked": "I know I can access a kind of recklessness, which doesn't always work, but I know how to really hype myself up now. | There are so many auteur directors whose movies don't make any money, but there's always a believer somewhere. | I think there are believers everywhere if you are a believer."
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Robert Pattinson Says He Was \"Genuinely Throwing Up\" Before \"Primetime\" Premiere",
+      "by": "TheWrap",
+      "venue": "TheWrap",
+      "year": 2026,
+      "url": "https://www.thewrap.com/creative-content/movies/robert-pattinson-primetime-interview-chris-hansen/",
+      "quote_checked": "genuinely throwing up, thinking, this is a huge mistake | But that's also part of the fun. | Part of me knows it's high risk, high reward. | if the opportunity is there, you have to take it."
+    }
+  ]
+}
