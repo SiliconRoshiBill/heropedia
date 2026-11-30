@@ -1,0 +1,79 @@
+{
+  "hero": "Pedro Sánchez",
+  "role": "President",
+  "checked": "2026-11-30",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+      "by": "Euronews",
+      "venue": "Euronews",
+      "year": 2026,
+      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Spain election: Sánchez defeat signals rightward shift",
+      "by": "CNBC",
+      "venue": "CNBC",
+      "year": 2026,
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    },
+    {
+      "id": "S3",
+      "type": "talk",
+      "title": "Institutional statement announcing general elections for November 29th",
+      "by": "Pedro Sánchez",
+      "venue": "La Moncloa",
+      "year": 2026,
+      "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/Paginas/2026/20261005-institutional-statement.aspx?qfr=121"
+    },
+    {
+      "id": "S4",
+      "type": "talk",
+      "title": "Investiture speech of the candidate for the Presidency of the Government",
+      "by": "Pedro Sánchez",
+      "venue": "La Moncloa",
+      "year": 2023,
+      "url": "https://www.lamoncloa.gob.es/lang/en/presidente/intervenciones/paginas/2023/20231115_investiture-speech.aspx"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Manual de resistencia: el primer libro de un presidente durante su mandato",
+      "by": "Público / Europa Press",
+      "venue": "Público",
+      "year": 2019,
+      "url": "https://www.publico.es/sociedad/manual-resistencia-primer-libro-presidente-mandato.html"
+    },
+    {
+      "id": "S6",
+      "type": "book",
+      "title": "Manual de Resistencia",
+      "by": "Pedro Sánchez",
+      "venue": "Ediciones Península",
+      "year": 2019,
+      "url": "https://www.planetadelibros.com/libro-manual-de-resistencia/291507"
+    },
+    {
+      "id": "S7",
+      "type": "article",
+      "title": "Pedro Sánchez Pérez-Castejón",
+      "by": "CIDOB",
+      "venue": "CIDOB",
+      "year": 2026,
+      "url": "https://www.cidob.org/en/lider-politico/pedro-sanchez-perez-castejon"
+    },
+    {
+      "id": "S8",
+      "type": "article",
+      "title": "Pedro Sánchez",
+      "by": "Wikipedia contributors",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
+    }
+  ]
+}
