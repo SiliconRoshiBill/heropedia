@@ -1,0 +1,61 @@
+{
+  "hero": "Alberto Núñez Feijóo",
+  "role": "Policy Advisor",
+  "checked": "2026-11-30",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+      "by": "Euronews",
+      "venue": "Euronews",
+      "year": 2026,
+      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Spain election: Sánchez defeat signals rightward shift",
+      "by": "CNBC",
+      "venue": "CNBC",
+      "year": 2026,
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Feijóo fails to win Spanish MPs' backing to become prime minister",
+      "by": "Associated Press",
+      "venue": "The Irish Times",
+      "year": 2023,
+      "url": "https://www.irishtimes.com/world/europe/2023/09/29/feijoo-fails-to-win-spanish-mps-backing-to-become-prime-minister"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Spain's conservatives put trust in Feijóo, the boring guy who wins every election by a landslide",
+      "by": "Associated Press",
+      "venue": "KSAT",
+      "year": 2023,
+      "url": "https://www.ksat.com/news/world/2023/07/21/spain-conservatives-entrust-feijoo-the-boring-guy-who-wins-every-election-by-a-landslide/"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Alberto Núñez Feijóo",
+      "by": "Wikipedia contributors",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Who is Alberto Núñez Feijóo? Spain's PP Leader 2026",
+      "by": "Rio Times Online",
+      "venue": "Rio Times Online",
+      "year": 2026,
+      "url": "https://www.riotimesonline.com/who-is-alberto-nunez-feijoo-spain-pp-leader-2026/"
+    }
+  ]
+}
