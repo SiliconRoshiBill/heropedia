@@ -1,0 +1,72 @@
+{
+  "hero": "Christine Lagarde",
+  "role": "Policy Advisor",
+  "checked": "2026-12-01",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "interview",
+      "title": "Interview with Christine Lagarde",
+      "by": "Jean-Claude Bourbon and Marie Dancer (La Croix)",
+      "venue": "European Central Bank (ecb.europa.eu)",
+      "year": 2026,
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.en.html"
+    },
+    {
+      "id": "S2",
+      "type": "talk",
+      "title": "Transcript: IMF's Christine Lagarde at the Most Powerful Women Summit",
+      "by": "Fortune",
+      "venue": "Fortune",
+      "year": 2013,
+      "url": "https://fortune.com/2013/10/16/transcript-imfs-christine-lagarde-at-mpw/"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "IMF Chief Christine Lagarde Found Guilty in Arbitration Case but Avoids Punishment",
+      "by": "Associated Press",
+      "venue": "The Boston Globe",
+      "year": 2016,
+      "url": "https://www.bostonglobe.com/business/2016/12/19/imf-chief-christine-lagarde-found-guilty-arbitration-case-but-avoids-punishment/DFcRvDWOpyRDAaUphvSarK/story.html"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "IMF Head Lagarde: Tax-shy Greeks 'Must Help Themselves'",
+      "by": "Agence France-Presse",
+      "venue": "Panorama.am",
+      "year": 2012,
+      "url": "https://panorama.am/en/news/2012/05/26/imf-greece/746924",
+      "quote_checked": "That's right"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Christine Lagarde Memoir ECB Ethics Warning",
+      "by": "journalarta",
+      "venue": "journalarta.com",
+      "year": 2026,
+      "url": "https://journalarta.com/en/2026/11/16/christine-lagarde-memoir-ecb-ethics-warning/",
+      "quote_checked": "And by the way, I strongly encourage you to buy the book"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "WEF Could Appoint Lagarde as Early as November, Sources Say",
+      "by": "Reuters",
+      "venue": "BNN Bloomberg",
+      "year": 2026,
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/10/15/wef-could-appoint-lagarde-as-early-as-november-reuters-sources-say/"
+    },
+    {
+      "id": "S7",
+      "type": "article",
+      "title": "Christine Lagarde",
+      "by": "Wikipedia contributors",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Christine_Lagarde"
+    }
+  ]
+}
