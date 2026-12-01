@@ -1,0 +1,52 @@
+{
+  "hero": "Jean-Luc Mélenchon",
+  "role": "Policy Advisor",
+  "checked": "2026-12-01",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "interview",
+      "title": "Jean-Luc Mélenchon Interview",
+      "by": "David Broder",
+      "venue": "The Nation",
+      "year": 2025,
+      "url": "https://www.thenation.com/article/world/jean-luc-melenchon-interview/"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "'Radical' or 'Hero'?: France Debates Leftist Candidate Jean-Luc Melenchon",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2026,
+      "url": "https://www.aljazeera.com/news/2026/11/7/radical-or-hero-france-debates-leftist-candidate-jean-luc-melenchon"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Jean-Luc Mélenchon",
+      "by": "CIDOB",
+      "venue": "CIDOB Biografies de líders polítics",
+      "year": 2026,
+      "url": "https://www.cidob.org/lider-politico/jean-luc-melenchon"
+    },
+    {
+      "id": "S4",
+      "type": "interview",
+      "title": "Jean-Luc Mélenchon : « Nous sommes les plus forts à gauche »",
+      "by": "Lucas Sarafian, Pauline Migevant and Pierre Jequier-Zalc",
+      "venue": "Politis",
+      "year": 2025,
+      "url": "https://www.politis.fr/articles/2025/11/entretien-jean-luc-melenchon-nous-sommes-les-plus-forts-a-gauche/"
+    },
+    {
+      "id": "S5",
+      "type": "book",
+      "title": "L'Avenir en commun — édition 2027",
+      "by": "Jean-Luc Mélenchon",
+      "venue": "melenchon2027.fr",
+      "year": 2026,
+      "url": "https://melenchon2027.fr/?p=26636"
+    }
+  ]
+}
