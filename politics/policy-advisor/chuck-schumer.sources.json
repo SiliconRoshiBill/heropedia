@@ -1,0 +1,88 @@
+{
+  "hero": "Chuck Schumer",
+  "role": "Policy Advisor",
+  "checked": "2026-12-02",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+      "by": "Mary Clare Jalonick and Joey Cappelletti (Associated Press)",
+      "venue": "PBS NewsHour",
+      "year": 2026,
+      "url": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Democrats re-elect Chuck Schumer to be Senate leader",
+      "by": "Lisa Hornung and Danielle Haynes",
+      "venue": "UPI",
+      "year": 2026,
+      "url": "https://www.upi.com/Top_News/US/2026/12/01/senate-schumer-van-hollen-vote/9421796133607"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Democratic Party wins US Senate in 2026 midterm elections",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera English",
+      "year": 2026,
+      "url": "https://aljazeera.com/news/2026/11/4/democratic-party-flips-us-senate-in-2026-midterm-elections"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "About Chuck",
+      "by": "Office of Senator Chuck Schumer",
+      "venue": "schumer.senate.gov",
+      "year": 2026,
+      "url": "https://www.schumer.senate.gov/about"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "The Great Kibitzer: How Chuck Schumer Got the Senate Moving Again",
+      "by": "Molly Ball",
+      "venue": "TIME",
+      "year": 2021,
+      "url": "https://time.com/6094557/chuck-schumer-profile"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Second-guessed but still in charge: Schumer gets his McConnell moment",
+      "by": "Burgess Everett",
+      "venue": "Semafor (via Yahoo News)",
+      "year": 2025,
+      "url": "https://www.yahoo.com/news/second-guessed-still-charge-schumer-204627212.html"
+    },
+    {
+      "id": "S7",
+      "type": "article",
+      "title": "Schumer refuses to step down as Senate Dem leader, defends shutdown vote",
+      "by": "Danielle Wallace",
+      "venue": "Fox News (via KTVU)",
+      "year": 2025,
+      "url": "https://www.ktvu.com/news/senator-chuck-schumer-shutdown-vote"
+    },
+    {
+      "id": "S8",
+      "type": "article",
+      "title": "\"There was no leverage\": Schumer says voting to avoid shutdown sidestepped harm from \"evil people\"",
+      "by": "Alex Galbraith",
+      "venue": "Salon (via Yahoo News)",
+      "year": 2025,
+      "url": "https://www.yahoo.com/news/no-leverage-schumer-says-voting-144501510.html"
+    },
+    {
+      "id": "S9",
+      "type": "article",
+      "title": "Transcript: Leader Schumer Remarks and Q&A on Republican Appropriations Chaos",
+      "by": "Senate Democratic Caucus",
+      "venue": "democrats.senate.gov",
+      "year": 2025,
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/transcript-leader-schumer-remarks-and-qanda-on-republican-appropriations-chaos"
+    }
+  ]
+}
