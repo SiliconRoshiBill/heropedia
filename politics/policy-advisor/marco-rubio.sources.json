@@ -1,0 +1,61 @@
+{
+  "hero": "Marco Rubio",
+  "role": "Policy Advisor",
+  "checked": "2026-12-02",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Rubio Concerned Russia's War Could Spill Beyond Ukraine's Borders",
+      "by": "Reid Standish",
+      "venue": "Radio Free Europe/Radio Liberty (RFE/RL)",
+      "year": 2026,
+      "url": "https://www.rferl.org/a/rubio-russia-war-spill-beyond-ukraine-borders/33872989.html"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Rubio: Mögliche Ausweitung des Ukraine-Kriegs sorgt USA",
+      "by": "dpa",
+      "venue": "inFranken.de",
+      "year": 2026,
+      "url": "https://www.infranken.de/welt/rubio-moegliche-ausweitung-des-ukraine-kriegs-sorgt-usa-art-6398089"
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "Marco Rubio on Face the Nation",
+      "by": "CBS News",
+      "venue": "rev.com (transcript)",
+      "year": 2025,
+      "url": "https://rev.com/transcripts/marco-rubio-on-face-the-nation"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Five key takeaways from US Secretary of State Rubio's year-end briefing",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera English",
+      "year": 2025,
+      "url": "https://www.aljazeera.com/news/2025/12/19/five-key-takeaways-from-us-secretary-of-state-rubios-year-end-briefing"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "At NATO meeting, Rubio embarks on another mission to ease tensions with allies",
+      "by": "Matthew Lee (Associated Press)",
+      "venue": "PBS NewsHour",
+      "year": 2026,
+      "url": "https://www.pbs.org/newshour/world/at-nato-meeting-rubio-embarks-on-another-mission-to-ease-tensions-with-allies"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "From Backer to Broker: Rubio Signals More Transactional America on NATO, Ukraine, Russia",
+      "by": "Kyiv Post",
+      "venue": "Kyiv Post",
+      "year": 2025,
+      "url": "https://www.kyivpost.com/amp/post/66634"
+    }
+  ]
+}
