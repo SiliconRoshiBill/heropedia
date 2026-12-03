@@ -1,0 +1,52 @@
+{
+  "hero": "Pete Hegseth",
+  "role": "Policy Advisor",
+  "checked": "2026-12-03",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "talk",
+      "title": "State of the Force Address",
+      "by": "Secretary Pete Hegseth",
+      "venue": "Rev (transcript)",
+      "year": 2026,
+      "url": "https://www.rev.com/transcripts/state-of-the-force-address"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Leaning into culture war flashpoints, Hegseth says he has transformed U.S. military",
+      "by": "Tom Bowman",
+      "venue": "WFAE (NPR)",
+      "year": 2026,
+      "url": "https://www.wfae.org/united-states-world/2026-09-30/leaning-into-culture-war-flashpoints-hegseth-says-he-has-transformed-u-s-military"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Pentagon Officials Are Already Discussing Who Could Replace Hegseth",
+      "by": "Nick Turse",
+      "venue": "The Intercept",
+      "year": 2026,
+      "url": "https://theintercept.com/2026/11/06/pentagon-hegseth-replacement-desantis-waltz/"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Senate confirms Pete Hegseth as defense secretary, with VP Vance breaking a tie",
+      "by": "CBS News staff",
+      "venue": "CBS News",
+      "year": 2025,
+      "url": "https://www.cbsnews.com/news/pete-hegseth-confirmation-vote-senate-defense-secretary"
+    },
+    {
+      "id": "S5",
+      "type": "interview",
+      "title": "Pete Hegseth's 'War on Warriors' examines how military was 'manipulated' into going woke by the left",
+      "by": "Brian Flood",
+      "venue": "Fox News",
+      "year": 2024,
+      "url": "https://www.foxnews.com/media/pete-hegseths-war-warriors-examines-military-manipulated-going-woke-left"
+    }
+  ]
+}
