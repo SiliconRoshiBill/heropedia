@@ -1,0 +1,70 @@
+{
+  "hero": "James Talarico",
+  "role": "Policy Advisor",
+  "checked": "2026-12-03",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Democrat James Talarico wins Texas Senate seat",
+      "by": "Associated Press",
+      "venue": "WUNC",
+      "year": 2026,
+      "url": "https://www.wunc.org/2026-11-03/democrat-james-talarico-wins-texas-senate-seat"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Full speech: Talarico vows a politics of love in speech after historic Senate win",
+      "by": "KSAT staff",
+      "venue": "KSAT",
+      "year": 2026,
+      "url": "https://www.ksat.com/news/local/2026/11/04/full-speech-talarico-vows-a-politics-of-love-in-speech-after-historic-senate-win/"
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "From the Sanctuary to the Streets: A Conversation with James Talarico",
+      "by": "Craig Nash",
+      "venue": "Good Faith Media",
+      "year": 2024,
+      "url": "https://goodfaithmedia.org/a-conversation-with-james-talarico/"
+    },
+    {
+      "id": "S4",
+      "type": "interview",
+      "title": "Politics, faith and mission: A conversation with Rep. James Talarico",
+      "by": "Greg Garrett",
+      "venue": "Baptist News Global",
+      "year": 2025,
+      "url": "https://baptistnews.com/article/politics-faith-and-mission-a-conversation-with-rep-james-talarico/"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Texas Democrat slams requiring schools to display Ten Commandments in classrooms: 'Un-American'",
+      "by": "KUTV staff",
+      "venue": "KUTV",
+      "year": 2023,
+      "url": "https://kutv.com/news/nation-world/texas-democrat-slams-requiring-schools-to-display-ten-commandments-in-classrooms-un-american-christian-james-talarico-jesus-christ-bill-1515-3448-house-senate-thou-shall"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Talarico rips Trump's 'corny' nicknames for opponents in Kimmel interview",
+      "by": "KDVR staff",
+      "venue": "KDVR",
+      "year": 2026,
+      "url": "https://kdvr.com/news/nationalworld-news/talarico-rips-trumps-corny-nicknames-for-opponents-in-kimmel-interview/"
+    },
+    {
+      "id": "S7",
+      "type": "article",
+      "title": "Joe Rogan Tells Texas Democrat James Talarico He Should Run for President",
+      "by": "Nik Popli",
+      "venue": "TIME",
+      "year": 2025,
+      "url": "https://time.com/7304119/joe-rogan-james-talarico/"
+    }
+  ]
+}
