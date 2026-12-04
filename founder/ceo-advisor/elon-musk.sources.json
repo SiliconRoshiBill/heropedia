@@ -1,7 +1,7 @@
 {
   "hero": "Elon Musk",
   "role": "CEO Advisor",
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "sources": [
     {
       "id": "S1",
@@ -48,6 +48,16 @@
       "venue": "Electrek",
       "year": 2015,
       "url": "https://electrek.co/2015/10/14/tesla-reveals-all-the-details-of-its-autopilot-and-its-software-v7-0-slide-presentation-and-audio-conference/"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "SpaceX and Tesla boards form special committees to review merger",
+      "by": "Kirsten Korosec",
+      "venue": "TechCrunch",
+      "year": 2026,
+      "url": "https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/",
+      "quote_checked": "Because I'm a conflicted party, I can't actually be in the discussions of the special committees"
     }
   ]
 }
