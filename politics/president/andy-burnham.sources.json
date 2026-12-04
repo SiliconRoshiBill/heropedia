@@ -1,0 +1,79 @@
+{
+  "hero": "Andy Burnham",
+  "role": "President",
+  "checked": "2026-12-04",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "book",
+      "title": "Head North: A Rallying Cry for a More Equal Britain",
+      "by": "Andy Burnham and Steve Rotheram",
+      "venue": "Orion/Trapeze",
+      "year": 2024,
+      "url": "https://www.orionbooks.co.uk/titles/andy-burnham/head-north/9781398719743/"
+    },
+    {
+      "id": "S2",
+      "type": "talk",
+      "title": "PM statement to the House of Commons: 1 September 2026",
+      "by": "Andy Burnham",
+      "venue": "GOV.UK",
+      "year": 2026,
+      "url": "https://www.gov.uk/government/speeches/pm-statement-to-the-house-of-commons-1-september-2026"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Andy Burnham uses first speech as PM to call for national sense of unity",
+      "by": "Irish News",
+      "venue": "Irish News",
+      "year": 2026,
+      "url": "https://www.irishnews.com/news/uk/andy-burnham-uses-first-speech-as-pm-to-call-for-national-sense-of-unity-XEFPQTLUVVMARLQPU2SAI4WIQM/"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "What Manchester does today, the world does tomorrow: Mayor Andy Burnham hails city-region's success and calls for bold action from government in Belfast speech",
+      "by": "Greater Manchester Combined Authority",
+      "venue": "greatermanchester-ca.gov.uk",
+      "year": 2024,
+      "url": "https://greatermanchester-ca.gov.uk/news/what-manchester-does-today-the-world-does-tomorrow-mayor-andy-burnham-hails-city-region-s-success-and-calls-for-bold-action-from-government-in-belfast-speech"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Inside The Hive: What Burnham's Manchesterism Means",
+      "by": "Ros Taylor",
+      "venue": "PoliticsHome",
+      "year": 2026,
+      "url": "https://www.politicshome.com/news/article/inside-hive-burnhams-manchesterism-means"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Burnham says it's clear Russia interfered with Brexit",
+      "by": "LBC",
+      "venue": "LBC",
+      "year": 2026,
+      "url": "https://www.lbc.co.uk/politics/uk-politics/burnham-says-its-clear-russia-interferred-with-breixt/"
+    },
+    {
+      "id": "S7",
+      "type": "article",
+      "title": "UK, France Call Macron-Burnham Transcript 'Fake.' Moscow Calls It 'Highly Problematic'",
+      "by": "RFE/RL",
+      "venue": "Radio Free Europe/Radio Liberty",
+      "year": 2026,
+      "url": "https://www.rferl.org/a/uk-france-call-macron-burnham-transcript-fake-moscow-calls-it-highly-problematic/33913311.html"
+    },
+    {
+      "id": "S8",
+      "type": "article",
+      "title": "Health Secretary announces new measures to tackle serious failures in NHS foundation trusts",
+      "by": "Department of Health",
+      "venue": "wired-gov.net",
+      "year": 2009,
+      "url": "https://www.wired-gov.net/wg/wg-news-1.nsf/print/HEALTH+SECRETARY+ANNOUNCES+NEW+MEASURES+TO+TACKLE+SERIOUS+FAILURES+IN+NHS+FOUNDATION+TRUSTS+21072009101000"
+    }
+  ]
+}
