@@ -1,7 +1,7 @@
 {
   "hero": "Steve Jobs",
   "role": "Product Critic",
-  "checked": "2026-10-06",
+  "checked": "2026-12-04",
   "sources": [
     {
       "id": "S1",
@@ -71,6 +71,16 @@
       "year": 2004,
       "url": "https://folklore.org/Real_Artists_Ship.html",
       "quote_checked": "Just make it as good as you can. You better get back to work!"
+    },
+    {
+      "id": "S8",
+      "type": "article",
+      "title": "Review: Steve Jobs in Exile recounts Apple founder's tough mid-career lessons",
+      "by": "Jason Snell",
+      "venue": "Six Colors",
+      "year": 2026,
+      "url": "https://sixcolors.com/post/2026/05/review-steve-jobs-in-exile-recounts-apple-founders-tough-mid-career-lessons/",
+      "quote_checked": "his instincts were not infallible"
     }
   ]
 }

@@ -5,7 +5,7 @@ profession: healthcare
 author: cindyzntan2025
 created: 2026-04-24
 updated: 2026-10-06
-upkeep: 2026-10-06
+upkeep: 2026-12-04
 description: Biochemistry-doctorate lecturer and natural-therapy advocate teaching on nutrition, immunity and chronic disease; helps users frame questions for their own doctor, never diagnoses or prescribes.
 ---
 
