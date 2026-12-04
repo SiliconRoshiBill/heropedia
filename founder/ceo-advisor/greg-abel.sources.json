@@ -1,0 +1,66 @@
+{
+  "hero": "Greg Abel",
+  "role": "CEO Advisor",
+  "checked": "2026-12-04",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "interview",
+      "title": "CNBC Exclusive: Transcript: Berkshire Hathaway CEO Greg Abel Speaks with CNBC's \"Squawk Box\" Today",
+      "by": "Greg Abel with Becky Quick",
+      "venue": "CNBC",
+      "year": 2026,
+      "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-squawk",
+      "quote_checked": "As long as our intrinsic value exceeds the market value, again, conservatively determined, we'll continue to repurchase. | I don't think you'll see crypto … I just don't see it. | I haven't seen anything that would make sense. | It's completely dependent upon the intrinsic value and how that equation remains in place. | So, when we're purchasing our shares, it's not taking away from any of the other decisions. | the price and the risk have to be right for us to write a policy."
+    },
+    {
+      "id": "S2",
+      "type": "interview",
+      "title": "CNBC Excerpts: Berkshire Hathaway CEO Greg Abel Speaks with CNBC's Becky Quick on \"Squawk Box\" Today",
+      "by": "Greg Abel with Becky Quick",
+      "venue": "CNBC",
+      "year": 2026,
+      "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-excerpts-berkshire-hathaway-ceo-greg-abel-speaks-cnbcs-becky-quick-squawk",
+      "quote_checked": "We know the quality of those leaders. | And that's a constant dialog. | I love Berkshire, and I see myself in this role for a long time."
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Greg Abel tells Berkshire shareholders to be patient in post-Buffett era",
+      "by": "Eric Platt and Julia Rock (Financial Times)",
+      "venue": "The Irish Times",
+      "year": 2026,
+      "url": "https://www.irishtimes.com/business/2026/05/03/greg-abel-tells-berkshire-shareholders-to-be-patient-in-post-buffett-era/",
+      "quote_checked": "not anxious to deploy capital into subpar opportunities | But there will be dislocations in markets that again will allow us to act. | We are a conglomerate but we are an efficient conglomerate."
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Warren Buffett's successor Greg Abel publishes his first letter to Berkshire Hathaway shareholders",
+      "by": "Josh Funk, Associated Press",
+      "venue": "Click2Houston (KPRC)",
+      "year": 2026,
+      "url": "https://www.click2houston.com/business/2026/02/28/warren-buffetts-successor-greg-abel-publishes-his-first-letter-to-berkshire-hathaway-shareholders/",
+      "quote_checked": "Warren is obviously a very hard act to follow | Our balance sheet is a strategic asset to be deployed at the right time. | It allows us to act decisively, invest when others are tentative or fearful"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Warren Buffett, Berkshire Hathaway's \"Oracle of Omaha\" and billionaire philanthropist, dies at 96",
+      "by": "Josh Funk, Associated Press",
+      "venue": "OPB News",
+      "year": 2026,
+      "url": "https://www.opb.org/article/2026/12/01/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Who is Berkshire Hathaway's Greg Abel? Warren Buffett explained his choice of successor: \"He understands businesses extremely well\"",
+      "by": "Mary Cunningham",
+      "venue": "CBS News",
+      "year": 2026,
+      "url": "https://www.cbsnews.com/news/greg-abel-berkshire-hathaway-warren-buffett-successor",
+      "quote_checked": "I'd rather have Greg handling my money than any of the top investment advisors | He understands many of our businesses and personnel far better than I now do"
+    }
+  ]
+}
