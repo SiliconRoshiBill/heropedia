@@ -1,0 +1,47 @@
+{
+  "hero": "Navi Pillay",
+  "role": "Policy Advisor",
+  "checked": "2026-12-05",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "2026 Nobel Peace Prize awarded to Navi Pillay",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2026,
+      "url": "https://www.aljazeera.com/news/2026/10/9/2026-nobel-peace-prize-awarded-to-navi-pillay",
+      "quote_checked": "dedicate this award to all of the survivors of international crimes"
+    },
+    {
+      "id": "S2",
+      "type": "interview",
+      "title": "The Nobel Peace Prize has come home, says SA's latest laureate Navi Pillay",
+      "by": "Daily Maverick",
+      "venue": "Daily Maverick",
+      "year": 2026,
+      "url": "https://www.dailymaverick.co.za/article/2026-11-09-the-nobel-peace-prize-has-come-home-says-sas-latest-laureate-navi-pillay/",
+      "quote_checked": "As long as I can."
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "An interview with Navi Pillay",
+      "by": "Lacuna",
+      "venue": "Lacuna",
+      "year": 2021,
+      "url": "https://lacuna.org.uk/justice/interview-navi-pillay/",
+      "quote_checked": "Aren't we here to render justice?"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "The bus driver's daughter",
+      "by": "Harvard Law School",
+      "venue": "Harvard Law Today",
+      "year": 2016,
+      "url": "https://hls.harvard.edu/today/the-bus-drivers-daughter/",
+      "quote_checked": "a war crime, no longer a trophy"
+    }
+  ]
+}

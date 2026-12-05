@@ -1,0 +1,54 @@
+{
+  "hero": "Tyson Fury",
+  "role": "Mentor and Coach",
+  "checked": "2026-12-05",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Tyson Fury and Anthony Joshua all set for December 11 fight in Cardiff",
+      "by": "The National",
+      "venue": "The National",
+      "year": 2026,
+      "url": "https://www.thenationalnews.com/sport/combat-sports/2026/09/24/tyson-fury-and-anthony-joshua-all-set-for-december-11-fight-in-cardiff/"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Tyson Fury to train himself for Arslanbek Makhmudov comeback fight: 'That might be the end, I might retire again'",
+      "by": "Sky Sports",
+      "venue": "Sky Sports",
+      "year": 2026,
+      "url": "https://www.skysports.com/boxing/news/12183/13508652/tyson-fury-to-train-himself-for-arslanbek-makhmudov-comeback-fight-that-might-be-the-end-i-might-retire-again",
+      "quote_checked": "I'm a one-man army. I train myself like Clubber Lang"
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "Tyson Fury opens up on mental health",
+      "by": "Yahoo Sports UK",
+      "venue": "Yahoo Sports UK",
+      "year": 2026,
+      "url": "https://uk.sports.yahoo.com/news/tyson-fury-opens-mental-health-183138307.html",
+      "quote_checked": "At one point I believed I was being tortured by demons"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Fury and Joshua holster their weapons as boxing power brokers take aim",
+      "by": "Sports Illustrated",
+      "venue": "Sports Illustrated",
+      "year": 2026,
+      "url": "https://www.si.com/fannation/boxing/fury-and-joshua-holster-their-weapons-as-boxing-power-brokers-take-aim"
+    },
+    {
+      "id": "S5",
+      "type": "book",
+      "title": "Behind the Mask",
+      "by": "Tyson Fury",
+      "venue": "Century (Penguin Random House)",
+      "year": 2019,
+      "url": "https://www.penguin.co.uk/books/440268/behind-the-mask-by-tyson-fury/9781473577701"
+    }
+  ]
+}
