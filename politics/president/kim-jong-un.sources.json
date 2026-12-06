@@ -1,0 +1,56 @@
+{
+  "hero": "Kim Jong Un",
+  "role": "President",
+  "checked": "2026-12-06",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "North Korea's Kim calls for sharpening of 'nuclear shield and sword'",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2025,
+      "url": "https://www.aljazeera.com/news/2025/9/27/north-koreas-kim-calls-for-sharpening-of-nuclear-shield-and-sword",
+      "quote_checked": "We will never give up our nuclear weapons"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "N Korea's Kim pledges 'most special' ties with China in talks with Xi",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2026,
+      "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
+      "quote_checked": "developing ties with Beijing is the \"primary strategic task\" of Pyongyang's foreign policy"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "North Korean leader Kim travels to China for first state visit",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2026,
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "N. Korea must deal a 'blow' against hostile forces, Kim Jong Un tells ruling party",
+      "by": "NK News",
+      "venue": "NK News",
+      "year": 2019,
+      "url": "https://nknews.org/?p=854453",
+      "quote_checked": "deal a telling blow to hostile forces"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "North Korea: UN Should Act on Atrocities Report",
+      "by": "Human Rights Watch",
+      "venue": "Human Rights Watch",
+      "year": 2014,
+      "url": "https://www.hrw.org/news/2014/02/17/north-korea-un-should-act-atrocities-report",
+      "quote_checked": "pursuant to policies established at the highest level of the State"
+    }
+  ]
+}

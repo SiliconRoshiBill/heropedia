@@ -1,0 +1,65 @@
+{
+  "hero": "Mary Peltola",
+  "role": "Policy Advisor",
+  "checked": "2026-12-06",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Democrat Mary Peltola wins US Senate race in Alaska, beating incumbent Republican Dan Sullivan",
+      "by": "Becky Bohrer (Associated Press)",
+      "venue": "Oregon Public Broadcasting",
+      "year": 2026,
+      "url": "https://www.opb.org/article/2026/11/17/democrat-mary-peltola-wins-us-senate-race-in-alaska-beating-incumbent-republican-dan-sullivan/"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Peltola calls for bipartisanship after winning US Senate race: 'Alaska has so much to teach the rest of the nation'",
+      "by": "Iris Samuels",
+      "venue": "Anchorage Daily News",
+      "year": 2026,
+      "url": "https://www.adn.com/politics/2026/11/18/peltola-calls-for-bipartisanship-after-winning-us-senate-race-alaska-has-so-much-to-teach-the-rest-of-the-nation/",
+      "quote_checked": "Alaskans have made it clear that I am not being sent to D.C. to be a partisan"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Sexism, price gouging & child tax credits — Mary Peltola, Alaska's next senator",
+      "by": "Alaska's News Source",
+      "venue": "Alaska's News Source",
+      "year": 2026,
+      "url": "https://www.alaskasnewssource.com/2026/11/24/sexism-price-gouging-child-tax-credits-mary-peltola-alaskas-next-senator/",
+      "quote_checked": "I'm not here to make friends. I'm here to get things done."
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Alaska certifies election, locking in wins for Peltola, JKT and Begich",
+      "by": "Alaska's News Source",
+      "venue": "Alaska's News Source",
+      "year": 2026,
+      "url": "https://www.alaskasnewssource.com/2026/11/23/alaska-certifies-election-locking-wins-peltola-jkt-begich/"
+    },
+    {
+      "id": "S5",
+      "type": "interview",
+      "title": "US Senate candidate Mary Peltola says rural Alaskans are being 'pinched on all ends'",
+      "by": "Evan Erickson",
+      "venue": "KYUK",
+      "year": 2026,
+      "url": "https://www.kyuk.org/politics/2026-07-16/us-senate-candidate-mary-peltola-says-rural-alaskans-are-being-pinched-on-all-ends",
+      "quote_checked": "So we're being just pinched on all ends"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Peltola will be first Alaska Native to serve in US Senate, a milestone hailed by leaders",
+      "by": "Alex DeMarban",
+      "venue": "Anchorage Daily News",
+      "year": 2026,
+      "url": "https://www.adn.com/politics/2026/11/19/peltola-will-be-first-alaska-native-to-serve-in-us-senate-a-milestone-hailed-by-leaders/",
+      "quote_checked": "is slated to become the first Alaska Native to serve in the Senate when she's sworn in Jan. 3"
+    }
+  ]
+}
