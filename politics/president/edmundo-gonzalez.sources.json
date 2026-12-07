@@ -1,0 +1,55 @@
+{
+  "hero": "Edmundo González",
+  "role": "President",
+  "checked": "2026-12-07",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "by": "Associated Press",
+      "venue": "OPB",
+      "year": 2026,
+      "url": "https://www.opb.org/article/2026/12/04/edmundo-gonzalez-returns-to-venezuela/"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Venezuelan opposition figure Edmundo González returns from exile",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2026,
+      "url": "https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
+      "quote_checked": "I am the custodian of a mandate that belongs to the Venezuelan people | Finally, I'm coming home"
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "Democracy Dialogues: Edmundo González on Venezuela's Next Steps",
+      "by": "Eric Farnsworth",
+      "venue": "Americas Society/Council of the Americas",
+      "year": 2025,
+      "url": "https://as-coa.org/watchlisten/democracy-dialogues-edmundo-gonzalez-venezuelas-next-steps",
+      "quote_checked": "There's now greater interest in finding a resolution to the Venezuelan political crisis within U.S. foreign policy | The only language [the regime] understands is pressure | Sooner or later, we will win."
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Ex-Venezuelan diplomat 'never' considered being president but will launch campaign this month",
+      "by": "Associated Press",
+      "venue": "NBC News",
+      "year": 2024,
+      "url": "https://www.nbcnews.com/news/latino/ex-venezuelan-diplomat-never-considered-president-will-launch-campaign-rcna151672",
+      "quote_checked": "Never | I have never held an elected position"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "How U.S. forces captured Venezuelan leader Nicolás Maduro in Caracas",
+      "by": "PBS NewsHour",
+      "venue": "PBS NewsHour",
+      "year": 2026,
+      "url": "https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas"
+    }
+  ]
+}
