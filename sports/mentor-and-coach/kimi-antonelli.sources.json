@@ -1,0 +1,56 @@
+{
+  "hero": "Kimi Antonelli",
+  "role": "Mentor and Coach",
+  "checked": "2026-12-07",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "'Just the beginning' for Antonelli, F1's prodigious, charismatic new king",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2026,
+      "url": "https://www.aljazeera.com/sports/2026/11/2/just-the-beginning-for-antonelli-f1s-prodigious-charismatic-new-king",
+      "quote_checked": "This is just the beginning. This win is just going to mark a beginning, a new point to build on"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Kimi Antonelli makes F1 history - where he ranks among youngest world champions",
+      "by": "Lewis Larkam",
+      "venue": "Crash.net",
+      "year": 2026,
+      "url": "https://www.crash.net/f1/feature/1107916/1/kimi-antonelli-makes-f1-history-where-he-ranks-among-youngest-world-champions"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Antonelli shares mindset for Monaco weekend as he vows to keep racing 'hard but smart'",
+      "by": "Formula1.com",
+      "venue": "Formula1.com",
+      "year": 2026,
+      "url": "https://www.formula1.com/en/latest/article/antonelli-shares-mindset-for-monaco-weekend-as-he-vows-to-keep-racing-hard-but-smart.4t0GNQkLvlBQfrrfIRVT4I",
+      "quote_checked": "I'm not thinking about the championship or anything like that. | it's really easy to start flying high and lose sight and focus of the ultimate goal | I'm not the kind of guy who backs down | Nothing is going to come easy, so I definitely have to work for it"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Antonelli reveals psychologist support after tough rookie year",
+      "by": "GMM",
+      "venue": "GrandPrix.com",
+      "year": 2026,
+      "url": "https://www.grandprix.com/news/antonelli-reveals-psychologist-support-after-tough-rookie-year.html",
+      "quote_checked": "I did a few sessions with my psychologist | We looked back and understood what went well and what went wrong in 2025 | I want to be able to say I gave 100 percent and got everything out of it | I want to keep growing as a person this year"
+    },
+    {
+      "id": "S5",
+      "type": "interview",
+      "title": "The Big Interview: Antonelli on his meteoric rise to F1 - 'I'm not afraid of being judged'",
+      "by": "Filip Cleeren and Roberto Chinchero",
+      "venue": "Motorsport.com",
+      "year": 2024,
+      "url": "https://www.motorsport.com/f1/news/the-big-interview-antonelli-on-his-meteoric-rise-im-not-afraid-of-being-judged/10643093/",
+      "quote_checked": "I'm not afraid of being judged, I know Mercedes has a clear opinion about my potential | Some degree of worry I think is always there, the prospect of not being able to perform | My approach is to see it as a great opportunity to learn, grow and also enjoy the moment | In all honesty I can tell you that for me today it is still a dream"
+    }
+  ]
+}
