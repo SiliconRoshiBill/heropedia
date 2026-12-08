@@ -1,0 +1,65 @@
+{
+  "hero": "Karl Deisseroth",
+  "role": "Research Scientist",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Karl Deisseroth wins Nobel Prize in physiology or medicine",
+      "by": "Stanford Medicine News Center",
+      "venue": "Stanford Medicine",
+      "year": 2026,
+      "url": "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html",
+      "quote_checked": "This is the key principle of optogenetics: precise causal perturbation. | The key moment occurred when I put the algal gene into neurons. | It was the approach with the highest risk but it turned out to be the one that worked best. | a valuable lesson | It took years to really build into a whole technology."
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Karl Deisseroth",
+      "by": "Wikipedia contributors",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Karl_Deisseroth"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "3 Scientists Share Nobel Prize in Physiology or Medicine for Optogenetics",
+      "by": "American Journal of Managed Care",
+      "venue": "AJMC",
+      "year": 2026,
+      "url": "https://www.ajmc.com/view/3-scientists-share-nobel-prize-in-physiology-or-medicine-for-optogenetics",
+      "quote_checked": "for their discoveries concerning light-gated ion channels and optogenetics"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Neuroscientist's book traverses the extremes of human behavior",
+      "by": "Stanford Medicine",
+      "venue": "Stanford Medicine Insights",
+      "year": 2021,
+      "url": "https://med.stanford.edu/news/insights/2021/06/neuroscientists-book-traverses-the-extremes-of-human-behavior.html",
+      "quote_checked": "A major theme of the book is that a single perspective alone is not enough for full understanding."
+    },
+    {
+      "id": "S5",
+      "type": "book",
+      "title": "Projections: A Story of Human Emotions",
+      "by": "Karl Deisseroth",
+      "venue": "Random House",
+      "year": 2021,
+      "url": "https://www.penguinrandomhouse.com/books/600209/projections-by-karl-deisseroth/9781984853707/"
+    },
+    {
+      "id": "S6",
+      "type": "interview",
+      "title": "Dr. Karl Deisseroth: Understanding & Healing the Mind",
+      "by": "Andrew Huberman with Karl Deisseroth",
+      "venue": "Huberman Lab Podcast",
+      "year": 2021,
+      "url": "https://www.hubermanlab.com/episode/karl-deisseroth-understanding-and-healing-the-mind",
+      "quote_checked": "I give nature the credit for creating channelrhodopsins. | It took really a few years to make optogenetics work. | Thinking about the symptoms as an engineer might and trying to identify the circuits that are likely working | once you understand how the circuitry works and which cells actually matter, then any treatment becomes more grounded | There's a path that you know is there. You don't quite see it, but it's there. | there were single words that I would spend days on because I was just not happy until I got it right."
+    }
+  ]
+}

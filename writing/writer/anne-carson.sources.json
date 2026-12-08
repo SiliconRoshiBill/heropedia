@@ -1,0 +1,46 @@
+{
+  "hero": "Anne Carson",
+  "role": "Writer",
+  "checked": "2026-12-08",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Canadian Author Anne Carson Wins Literature Nobel for 'Bold and Inventive' Works That Blend Genres",
+      "by": "Associated Press",
+      "venue": "Boston Globe",
+      "year": 2026,
+      "url": "https://www.bostonglobe.com/2026/10/08/world/canadian-author-anne-carson-wins-literature-nobel-bold-inventive-works-that-blend-genres/",
+      "quote_checked": "I think they're all crazy. | They have the usual questions, and I have no answers. | I'll get a sticker on the front of my book. Stickers help."
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Canadian Poet Anne Carson Brings Ancient Wisdom to Modern Audiences. Now She's a Nobel Laureate in Literature",
+      "by": "Smithsonian Magazine",
+      "venue": "Smithsonian Magazine",
+      "year": 2026,
+      "url": "https://www.smithsonianmag.com/smart-news/canadian-poet-anne-carson-brings-ancient-wisdom-to-modern-audiences-now-shes-a-nobel-laureate-in-literature-180989655/"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Writing Wisdom from Anne Carson: \"It Is Very Fun to Delete Stuff\"",
+      "by": "Literary Hub",
+      "venue": "Literary Hub",
+      "year": 2018,
+      "url": "https://lithub.com/writing-wisdom-from-anne-carson-it-is-very-fun-to-delete-stuff",
+      "quote_checked": "Edit ferociously and with joy, it is very fun to delete stuff. | I write to find out what I think about something."
+    },
+    {
+      "id": "S4",
+      "type": "interview",
+      "title": "Interview with Anne Carson",
+      "by": "Željka Marošević",
+      "venue": "The White Review",
+      "year": 2017,
+      "url": "https://www.thewhitereview.org/feature/interview-anne-carson/",
+      "quote_checked": "Living happens when your thought moves. | They form ahead of me in big waves that crash down when it's too late to save myself. | the shade of difference between two synonymous adjectives in a sentence | Publication of a book is always a bit of a non-event."
+    }
+  ]
+}
