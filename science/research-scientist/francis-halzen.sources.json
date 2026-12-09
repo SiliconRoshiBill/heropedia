@@ -1,0 +1,66 @@
+{
+  "hero": "Francis Halzen",
+  "role": "Research Scientist",
+  "checked": "2026-12-09",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "interview",
+      "title": "Searching For \"Ghost Particles\": Why We're Hunting For Cosmic Neutrinos, With Nobel Prize Winner Francis Halzen",
+      "by": "IFLScience",
+      "venue": "IFLScience",
+      "year": 2026,
+      "url": "https://www.iflscience.com/searching-for-ghost-particles-why-were-hunting-for-cosmic-neutrinos-with-nobel-prize-winner-francis-halzen-85250",
+      "quote_checked": "The first surprise was that we discovered the first two cosmic neutrinos totally by accident. | We are looking for the Large Hadron Collider in the sky"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "The latest Wisconsin Nobel Prize winner credits scientific collaboration",
+      "by": "Wisconsin Public Radio (WPR)",
+      "venue": "wpr.org",
+      "year": 2026,
+      "url": "https://www.wpr.org/news/latest-wisconsin-nobel-prize-winner-francis-halzen-scientific-collaboration",
+      "quote_checked": "Scientists collaborate. Borders don't mean anything. | My part of the work was not as important as that of some other people over the years. | We are a collaboration of some 450 people now. | We worked 35 years to get this data."
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Francis Halzen wins the 2026 Nobel Prize in physics",
+      "by": "Astronomy.com",
+      "venue": "Astronomy.com",
+      "year": 2026,
+      "url": "https://www.astronomy.com/science/francis-halzen-wins-the-2026-nobel-prize-in-physics/",
+      "quote_checked": "This is a celebration of a very unusual project | It is difficult to imagine that we could have pulled this off anywhere but at UW-Madison | where unconventional ideas can thrive"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Profile: Who is Francis Halzen, the Nobel physics laureate behind Antarctic 'ghost particle' hunt?",
+      "by": "Anadolu Agency",
+      "venue": "aa.com.tr",
+      "year": 2026,
+      "url": "https://www.aa.com.tr/en/features/profile-who-is-francis-halzen-the-nobel-physics-laureate-behind-antarctic-ghost-particle-hunt/4079793",
+      "quote_checked": "We started small and, to our own amazement, we overcame all these hurdles"
+    },
+    {
+      "id": "S5",
+      "type": "interview",
+      "title": "The Nobel Winner Searching For Deep-Space Neutrinos In Antarctica",
+      "by": "Ira Flatow with Francis Halzen",
+      "venue": "Science Friday",
+      "year": 2026,
+      "url": "https://www.sciencefriday.com/segments/the-nobel-winner-searching-for-deep-space-neutrinos-in-antarctica/",
+      "quote_checked": "They go through everything. And it's only occasionally that you can catch one. | If you go a mile deep, then you have to only find one neutrino in a million events that impersonate a neutrino."
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Francis Halzen",
+      "by": "Wikipedia contributors",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Francis_Halzen"
+    }
+  ]
+}
