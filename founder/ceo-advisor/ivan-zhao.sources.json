@@ -1,0 +1,56 @@
+{
+  "hero": "Ivan Zhao",
+  "role": "CEO Advisor",
+  "checked": "2026-12-09",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "interview",
+      "title": "Notion's Ivan Zhao: The Refounder",
+      "by": "Sequoia Capital",
+      "venue": "Sequoia Capital podcast",
+      "year": 2026,
+      "url": "https://sequoiacap.com/podcast/notions-ivan-zhao-the-refounder",
+      "quote_checked": "We started a mantra in the company. We want to be a jazz band, not a marching band. | I realized I cannot be a marching band person. That's just not me. | So my co-founder Simon and I said, let's just lay off everybody and go by ourselves. | You know you're dead if you don't do it. | That was like a year and a half of going nowhere, and morale was definitely low. | GPT-4 is a religious experience for me. | No longer optimizing for people's experience, but optimizing for people's agency, energy, optimism, curiosity. | So hire for super junior, super senior. | So the shape is more like a barbell. Because the senior people provide taste. | Building with language models back then, and somewhat still now, is like brewing beer. | Language model plus software is that. It's the steel for organizations."
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+      "by": "The Next Web",
+      "venue": "thenextweb.com",
+      "year": 2026,
+      "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+      "quote_checked": "We care about what the agent reads and writes, specifically things like skills, memories, the plugins."
+    },
+    {
+      "id": "S3",
+      "type": "interview",
+      "title": "The Notion story: from near-death to a $10 billion mission",
+      "by": "Lenny's Newsletter",
+      "venue": "lennysnewsletter.com",
+      "year": 2026,
+      "url": "https://www.lennysnewsletter.com/p/the-notion-story-from-near-death",
+      "quote_checked": "People don't want to build apps. | Reset and start again if you need to. | If you build something great, the network will come and investors will say yes."
+    },
+    {
+      "id": "S4",
+      "type": "interview",
+      "title": "Notion's founder on the one thing your AI is missing",
+      "by": "Every",
+      "venue": "every.to (podcast transcript)",
+      "year": 2026,
+      "url": "https://every.to/podcast/transcript-notion-s-founder-on-the-one-thing-your-ai-is-missing",
+      "quote_checked": "Agents can do a lot for us, but they can't have understanding for us. | I don't think we should surrender our understanding—definitely not without putting up a fight. | People thought it was a fad—like crypto, right? | We usually don't think too much about the second-order and third-order effects. | Transitioning from pre- to post-AI is one of the most difficult things I've done building Notion."
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Notion (productivity software)",
+      "by": "Wikipedia contributors",
+      "venue": "Wikipedia",
+      "year": 2026,
+      "url": "https://en.wikipedia.org/wiki/Notion_(productivity_software)"
+    }
+  ]
+}
