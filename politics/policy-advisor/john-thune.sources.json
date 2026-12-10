@@ -1,0 +1,56 @@
+{
+  "hero": "John Thune",
+  "role": "Policy Advisor",
+  "checked": "2026-12-10",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Thune slams Schumer's 'kingmaker' politics, refuses to 'kiss the ring' in shutdown talks",
+      "by": "Alex Miller",
+      "venue": "Fox News",
+      "year": 2025,
+      "url": "https://www.foxnews.com/politics/thune-slams-schumers-kingmaker-politics-refuses-kiss-ring-shutdown-talks",
+      "quote_checked": "I've been around here when everything's decided by four people in Schumer's office. That's not a way to run the government | he likes to be the kingmaker and have everybody come and kiss the ring. And I just think that's not my style | I've offered up a process. I can't guarantee an outcome or result"
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Thune: Regular Order, Bipartisan Results on Appropriations",
+      "by": "Senate Republican Leader's Office",
+      "venue": "republicanleader.senate.gov",
+      "year": 2026,
+      "url": "https://www.republicanleader.senate.gov/newsroom/remarks/thune-regular-order-bipartisan-results-on-appropriations",
+      "quote_checked": "That's the way we should be passing appropriations bills: through regular order | In too many years, we've had massive omnibus bills being written behind closed doors | They've reported eight full-year bills from the committee - most of them with broad bipartisan support | we hadn't passed a single government funding bill in this chamber before August since 2018. In 2025, we passed three of them | appropriations doesn't always make headlines, but it is an important responsibility"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Thune: Democrats Delay Bipartisan Appropriations Bills",
+      "by": "Senate Republican Leader's Office",
+      "venue": "republicanleader.senate.gov",
+      "year": 2025,
+      "url": "https://www.republicanleader.senate.gov/newsroom/remarks/thune-democrats-delay-bipartisan-appropriations-bills",
+      "quote_checked": "I was committed to funding the government through the regular-order consideration of appropriations bills | The regular-order process gives senators from both parties the fullest chance to make their voices | I remain as committed as ever to funding the government through the regular-order process"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Size and shape of spending package a wild card as talks ramp up",
+      "by": "Roll Call",
+      "venue": "Roll Call",
+      "year": 2026,
+      "url": "https://rollcall.com/2026/12/03/size-and-shape-of-spending-package-a-wild-card-as-talks-ramp-up",
+      "quote_checked": "work in progress | we'd have to have text out there this weekend and start setting up the votes | The National Defense Authorization Act has come together in a way that I think enables it to get passed if we have a legislative vehicle for it to ride on"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Biography",
+      "by": "Office of Senator John Thune",
+      "venue": "thune.senate.gov",
+      "year": 2026,
+      "url": "https://www.thune.senate.gov/public/index.cfm/biography"
+    }
+  ]
+}
