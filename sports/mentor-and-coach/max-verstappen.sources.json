@@ -1,0 +1,67 @@
+{
+  "hero": "Max Verstappen",
+  "role": "Mentor and Coach",
+  "checked": "2026-12-10",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "'I couldn't keep it dry': Verstappen admits tears after emotional Abu Dhabi GP win",
+      "by": "Gulf News",
+      "venue": "Gulf News",
+      "year": 2026,
+      "url": "https://gulfnews.com/sport/motorsport/i-couldnt-keep-it-dry-verstappen-admits-tears-after-emotional-abu-dhabi-gp-win-1.500773365",
+      "quote_checked": "It's been a very tough week for the family | I promised my aunt, my niece and my nephew that I was going to win this race | I couldn't keep it dry on the final lap of the race | I'm normally not emotional but this week has been too much | At the same time with JP, I knew that it was going to be an emotional one, but it was the perfect send off | We won our first race together starting P4 and won our last starting P4"
+    },
+    {
+      "id": "S2",
+      "type": "interview",
+      "title": "Max Verstappen interview: 'The aggressive approach is out'",
+      "by": "The Race",
+      "venue": "The Race",
+      "year": 2021,
+      "url": "https://the-race.com/formula-1/the-aggressive-approach-is-out-max-verstappen-interview/",
+      "quote_checked": "I wasn't extra cautious or more aggressive | I was just being myself and how I approached my racing already for a long time | You need to score points on every single grand prix | you don't need to race all or nothing all the time"
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Long read: 'Every year I try to beat everybody else' – Why title success hasn't changed Max Verstappen",
+      "by": "Formula1.com",
+      "venue": "Formula1.com",
+      "year": 2022,
+      "url": "https://www.formula1.com/en/latest/article/long-read-every-year-i-try-to-beat-everybody-else-why-title-success-hasnt.74MrDrDv6MJdsKwrAxZpPx",
+      "quote_checked": "Every year I go into my season trying to beat everybody else | It really doesn't matter | If you're always trying to do your best every weekend, then why would you change that for a title decider?"
+    },
+    {
+      "id": "S4",
+      "type": "interview",
+      "title": "Lando Norris or Lewis Hamilton warning? Max Verstappen reveals approach to 2025",
+      "by": "Crash.net",
+      "venue": "Crash.net",
+      "year": 2025,
+      "url": "https://www.crash.net/f1/news/1061788/1/i-will-do-everything-i-can-win-verstappens-uncompromising-style",
+      "quote_checked": "I hate losing | I can acknowledge when someone does a better job, but it's still not nice to lose | I'm fully in control of what I'm doing"
+    },
+    {
+      "id": "S5",
+      "type": "article",
+      "title": "Max Verstappen tearful after winning season-ending Abu Dhabi GP for late uncle",
+      "by": "The Irish News",
+      "venue": "The Irish News",
+      "year": 2026,
+      "url": "https://www.irishnews.com/sport/motorsport/max-verstappen-tearful-after-winning-season-ending-abu-dhabi-gp-for-late-uncle-BYLTXEYILJOPBDVEGBGAJOUPQY/",
+      "quote_checked": "It has been a very tough week for the family | I promised my aunt, my niece and my nephew that I was going to win this race for them"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Verstappen's Abu Dhabi win makes clear he's the man to beat in F1 in 2027",
+      "by": "TSN",
+      "venue": "TSN",
+      "year": 2026,
+      "url": "https://www.tsn.ca/motorsports/formula-1/article/verstappens-abu-dhabi-win-makes-clear-hes-the-man-to-beat-in-f1-in-2027-n1-50703550/",
+      "quote_checked": "I'm normally not very emotional, but, yeah, this week has probably been a little bit too much | Thank you, mate. We gave it everything, like always"
+    }
+  ]
+}
