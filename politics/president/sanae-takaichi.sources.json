@@ -1,0 +1,64 @@
+{
+  "hero": "Sanae Takaichi",
+  "role": "President",
+  "checked": "2026-12-11",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "article",
+      "title": "Japan's Takaichi is winning fans not with politics but with her style and 'work, work, work' mantra",
+      "by": "The Associated Press",
+      "venue": "NBC News",
+      "year": 2025,
+      "url": "https://www.nbcnews.com/news/amp/rcna247339",
+      "quote_checked": "I will abandon the idea of a 'work-life balance' — I will work, work, work, work and work. | I sleep about two hours now, four hours at the longest. | It's probably bad for my skin. | I have no intention of encouraging other people to overwork, or suggesting long working hours as a virtue. I hope there is no misunderstanding."
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Japanese leader Takaichi warns of China 'coercion' and vows security overhaul",
+      "by": "Reuters",
+      "venue": "NBC News",
+      "year": 2026,
+      "url": "https://www.nbcnews.com/world/asia/japanese-leader-takaichi-warns-china-coercion-vows-security-overhaul-rcna259857",
+      "quote_checked": "Japan faces its most severe and complex security environment since World War II | China has intensified its attempts to unilaterally change the status quo through force or coercion | A nation that does not take on challenges has no future | Politics that only seeks to protect cannot inspire hope."
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "Who is Sanae Takaichi, Japan's 'Iron Lady' and first female prime minister?",
+      "by": "Al Jazeera",
+      "venue": "Al Jazeera",
+      "year": 2025,
+      "url": "https://www.aljazeera.com/news/2025/10/21/who-is-sanae-takaichi-japans-iron-lady-and-first-female-prime-minister"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "Japan and China trade barbs after PM Takaichi says an attack on Taiwan would be 'an existential threat'",
+      "by": "Mari Yamaguchi and Ken Moritsugu, The Associated Press",
+      "venue": "PBS NewsHour",
+      "year": 2025,
+      "url": "https://www.pbs.org/newshour/amp/world/japan-and-china-trade-barbs-after-pm-takaichi-says-an-attack-on-taiwan-would-be-an-existential-threat",
+      "quote_checked": "If it involves the use of warships and military actions, it could by all means become a survival-threatening situation"
+    },
+    {
+      "id": "S5",
+      "type": "book",
+      "title": "日本の経済安全保障: 国家国民を守る黄金律 (Japan's Economic Security: The Golden Rule for Protecting the Nation and Its People)",
+      "by": "Sanae Takaichi",
+      "venue": "Asuka Shinsha",
+      "year": 2024,
+      "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I033565127"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Takaichi administration eyes 5-year defence budget of 70 trillion yen",
+      "by": "The Nation Thailand",
+      "venue": "The Nation Thailand",
+      "year": 2026,
+      "url": "https://www.nationthailand.com/news/40074315"
+    }
+  ]
+}

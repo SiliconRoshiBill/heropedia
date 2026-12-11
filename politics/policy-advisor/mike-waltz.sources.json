@@ -1,0 +1,55 @@
+{
+  "hero": "Mike Waltz",
+  "role": "Policy Advisor",
+  "checked": "2026-12-11",
+  "sources": [
+    {
+      "id": "S1",
+      "type": "talk",
+      "title": "Statement of Ambassador Michael Waltz: UN Reform Testimony Remarks",
+      "by": "Michael Waltz",
+      "venue": "House Foreign Affairs Committee",
+      "year": 2026,
+      "url": "https://docs.house.gov/meetings/FA/FA00/20260722/119463/HHRG-119-FA00-Wstate-WaltzM-20260722.pdf",
+      "quote_checked": "listen and learn | has drifted badly from its core mission | ballooned to $3.5 billion every single year | secured the first real budget cut in UN history | more than half a billion dollars overall | nearly 4,000 headquarters bureaucratic positions and reduced peacekeepers by 25 percent | 30, 40, 50 years with no exit strategy | peacekeepers should always be working themselves out of a job -- not sitting on their hands | if peacekeepers want to be reimbursed for equipment, they must use that equipment for peacekeeping | do less, better | laundered American taxpayers' money away from them as cash rewards for the NGO industrial complex | Dependency is out. Business is in."
+    },
+    {
+      "id": "S2",
+      "type": "article",
+      "title": "Waltz Goes Scorched Earth at UN: 'President Trump Has Met the Moment' on Iran",
+      "by": "Teri Christoph",
+      "venue": "RedState",
+      "year": 2026,
+      "url": "https://redstate.com/terichristoph/2026/02/28/waltz-remarks-at-un-security-council-n2199694",
+      "quote_checked": "This is a moment in history that requires moral clarity and President Trump has met the moment. | The most fundamental duty of any sovereign government is the protection of its people. | The international community has long-affirmed a simple and necessary principle: Iran cannot have a nuclear weapon."
+    },
+    {
+      "id": "S3",
+      "type": "article",
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+      "by": "The White House",
+      "venue": "whitehouse.gov",
+      "year": 2026,
+      "url": "https://whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+      "id": "S4",
+      "type": "article",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "by": "Brian Mann (NPR)",
+      "venue": "OPB",
+      "year": 2026,
+      "url": "https://www.opb.org/article/2026/12/05/what-to-know-about-new-white-house-press-secretary-mike-waltz/"
+    },
+    {
+      "id": "S5",
+      "type": "interview",
+      "title": "A conversation with 'Warrior Diplomat' Michael G. Waltz",
+      "by": "Dana Perino",
+      "venue": "Fox News",
+      "year": 2014,
+      "url": "https://www.foxnews.com/opinion/a-conversation-with-warrior-diplomat-michael-g-waltz.amp",
+      "quote_checked": "It's one thing to be able to create a policy. It's another altogether to be able to execute it. | our national security objectives are worth little more than the paper they are written on."
+    }
+  ]
+}
