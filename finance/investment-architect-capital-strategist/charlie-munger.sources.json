@@ -1,7 +1,7 @@
 {
   "hero": "Charlie Munger",
   "role": "Investment Architect Capital Strategist",
-  "checked": "2026-10-09",
+  "checked": "2026-12-11",
   "sources": [
     {
       "id": "S1",
@@ -41,6 +41,26 @@
       "year": 2026,
       "url": "https://en.wikipedia.org/wiki/Charlie_Munger",
       "quote_checked": "fold early when the odds are against you"
+    },
+    {
+      "id": "S5",
+      "type": "letter",
+      "title": "Vice Chairman's Thoughts – Past and Future",
+      "by": "Charles T. Munger",
+      "venue": "Berkshire Hathaway 2014 Annual Report",
+      "year": 2015,
+      "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf",
+      "quote_checked": "relying much on one thoughtful leader for a long, long time as he kept improving and brought in more people like himself"
+    },
+    {
+      "id": "S6",
+      "type": "letter",
+      "title": "Warren Buffett, The Great American (CEO tribute on Buffett's death)",
+      "by": "Gregory E. Abel",
+      "venue": "Berkshire Hathaway news release",
+      "year": 2026,
+      "url": "https://berkshirehathaway.com/dec0126.pdf",
+      "quote_checked": "Charlie gave the credit back to Warren, writing in his letter for Berkshire's 50th anniversary that Berkshire was built by \"relying much on one thoughtful leader...\""
     }
   ]
 }
