@@ -1,7 +1,7 @@
 {
   "hero": "Elon Musk",
   "role": "CEO",
-  "checked": "2026-10-06",
+  "checked": "2026-12-11",
   "sources": [
     {
       "id": "S1",
@@ -52,6 +52,16 @@
       "year": 2018,
       "url": "https://www.inverse.com/article/51229-elon-musk-nobody-ever-changed-the-world-on-40-hours-a-week",
       "quote_checked": "there are way easier places to work, but nobody ever changed the world on 40 hours a week."
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "Form 8-K: termination of discussions regarding a potential business combination with SpaceX",
+      "by": "Tesla, Inc.",
+      "venue": "U.S. Securities and Exchange Commission (SEC EDGAR)",
+      "year": 2026,
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+      "quote_checked": "unable to reach agreement on the terms, including among other things, with respect to valuation"
     }
   ]
 }

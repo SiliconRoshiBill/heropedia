@@ -1,7 +1,7 @@
 {
   "hero": "Charlie Munger",
   "role": "Investment Analyst",
-  "checked": "2026-10-08",
+  "checked": "2026-12-11",
   "sources": [
     {
       "id": "S1",
@@ -192,6 +192,16 @@
       "year": 2020,
       "url": "https://jasonzweig.com/charlie-munger-the-phone-is-not-ringing-off-the-hook/",
       "quote_checked": "one of the keys to great investing results is \"sitting on your ass.\""
+    },
+    {
+      "id": "S20",
+      "type": "letter",
+      "title": "Warren Buffett, The Great American (CEO tribute on Buffett's death)",
+      "by": "Gregory E. Abel",
+      "venue": "Berkshire Hathaway news release",
+      "year": 2026,
+      "url": "https://berkshirehathaway.com/dec0126.pdf",
+      "quote_checked": "Charlie gave the credit back to Warren, writing in his letter for Berkshire's 50th anniversary that Berkshire was built by \"relying much on one thoughtful leader...\""
     }
   ]
 }

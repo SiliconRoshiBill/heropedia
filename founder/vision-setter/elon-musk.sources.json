@@ -1,7 +1,7 @@
 {
   "hero": "Elon Musk",
   "role": "Vision Setter",
-  "checked": "2026-10-09",
+  "checked": "2026-12-11",
   "sources": [
     {
       "id": "S1",
@@ -48,6 +48,15 @@
       "venue": "Electrek",
       "year": 2015,
       "url": "https://electrek.co/2015/10/14/tesla-reveals-all-the-details-of-its-autopilot-and-its-software-v7-0-slide-presentation-and-audio-conference/"
+    },
+    {
+      "id": "S6",
+      "type": "article",
+      "title": "SpaceX Achieves First Starship Tower Catch",
+      "by": "Aerospace America (AIAA)",
+      "venue": "Aerospace America",
+      "year": 2026,
+      "url": "https://aerospaceamerica.aiaa.org/spacex-achieves-first-starship-tower-catch/"
     }
   ]
 }
